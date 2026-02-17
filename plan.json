@@ -1,0 +1,45 @@
+{
+  "forecast": {
+    "widget": 286,
+    "gadget": 244,
+    "panel": 131
+  },
+  "production_plan": {
+    "widget": 286,
+    "gadget": 244,
+    "panel": 25
+  },
+  "economics": [
+    {
+      "product": "widget",
+      "quantity": 286,
+      "revenue": 34320.0,
+      "cost": 20020.0,
+      "margin": 14300.0
+    },
+    {
+      "product": "gadget",
+      "quantity": 244,
+      "revenue": 23180.0,
+      "cost": 14152.0,
+      "margin": 9028.0
+    },
+    {
+      "product": "panel",
+      "quantity": 25,
+      "revenue": 4000.0,
+      "cost": 2750.0,
+      "margin": 1250.0
+    }
+  ],
+  "totals": {
+    "revenue": 61500.0,
+    "cost": 36922.0,
+    "profit": 24578.0
+  },
+  "remaining_resources": {
+    "labor_hours": 92.0,
+    "machine_hours": 78.7,
+    "material_units": 2.7
+  }
+}

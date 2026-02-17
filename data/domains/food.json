@@ -1,0 +1,44 @@
+{
+  "domain": "food",
+  "products": [
+    {
+      "name": "chocolate_bar",
+      "unit_price": 4.5,
+      "unit_cost": 1.8,
+      "max_production": 10000,
+      "labor_hours": 0.05,
+      "machine_hours": 0.08,
+      "material_units": 0.15
+    },
+    {
+      "name": "granola_box",
+      "unit_price": 6.0,
+      "unit_cost": 2.5,
+      "max_production": 8000,
+      "labor_hours": 0.06,
+      "machine_hours": 0.07,
+      "material_units": 0.2
+    },
+    {
+      "name": "protein_bar",
+      "unit_price": 3.5,
+      "unit_cost": 1.4,
+      "max_production": 12000,
+      "labor_hours": 0.04,
+      "machine_hours": 0.06,
+      "material_units": 0.12
+    }
+  ],
+  "resources": {
+    "labor_hours": 500,
+    "machine_hours": 700,
+    "material_units": 1800
+  },
+  "history": [
+    {"period": 1, "demand": {"chocolate_bar": 6000, "granola_box": 3500, "protein_bar": 7000}},
+    {"period": 2, "demand": {"chocolate_bar": 6200, "granola_box": 3800, "protein_bar": 7500}},
+    {"period": 3, "demand": {"chocolate_bar": 6500, "granola_box": 4000, "protein_bar": 7800}},
+    {"period": 4, "demand": {"chocolate_bar": 6800, "granola_box": 4200, "protein_bar": 8200}},
+    {"period": 5, "demand": {"chocolate_bar": 7100, "granola_box": 4500, "protein_bar": 8500}}
+  ]
+}

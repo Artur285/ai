@@ -1,0 +1,44 @@
+{
+  "domain": "furniture",
+  "products": [
+    {
+      "name": "wooden_chair",
+      "unit_price": 180,
+      "unit_cost": 85,
+      "max_production": 300,
+      "labor_hours": 3.5,
+      "machine_hours": 1.8,
+      "material_units": 5.0
+    },
+    {
+      "name": "wooden_table",
+      "unit_price": 350,
+      "unit_cost": 160,
+      "max_production": 150,
+      "labor_hours": 5.0,
+      "machine_hours": 2.5,
+      "material_units": 8.0
+    },
+    {
+      "name": "bookshelf",
+      "unit_price": 220,
+      "unit_cost": 95,
+      "max_production": 200,
+      "labor_hours": 4.0,
+      "machine_hours": 2.0,
+      "material_units": 6.5
+    }
+  ],
+  "resources": {
+    "labor_hours": 1500,
+    "machine_hours": 800,
+    "material_units": 2000
+  },
+  "history": [
+    {"period": 1, "demand": {"wooden_chair": 180, "wooden_table": 70, "bookshelf": 110}},
+    {"period": 2, "demand": {"wooden_chair": 195, "wooden_table": 75, "bookshelf": 120}},
+    {"period": 3, "demand": {"wooden_chair": 210, "wooden_table": 82, "bookshelf": 125}},
+    {"period": 4, "demand": {"wooden_chair": 220, "wooden_table": 88, "bookshelf": 135}},
+    {"period": 5, "demand": {"wooden_chair": 240, "wooden_table": 95, "bookshelf": 140}}
+  ]
+}

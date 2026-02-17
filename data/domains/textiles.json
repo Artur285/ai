@@ -1,0 +1,44 @@
+{
+  "domain": "textiles",
+  "products": [
+    {
+      "name": "t_shirt",
+      "unit_price": 22,
+      "unit_cost": 8,
+      "max_production": 5000,
+      "labor_hours": 0.4,
+      "machine_hours": 0.2,
+      "material_units": 0.5
+    },
+    {
+      "name": "denim_jeans",
+      "unit_price": 55,
+      "unit_cost": 22,
+      "max_production": 3000,
+      "labor_hours": 0.8,
+      "machine_hours": 0.4,
+      "material_units": 1.2
+    },
+    {
+      "name": "leather_bag",
+      "unit_price": 140,
+      "unit_cost": 65,
+      "max_production": 800,
+      "labor_hours": 2.0,
+      "machine_hours": 0.5,
+      "material_units": 1.8
+    }
+  ],
+  "resources": {
+    "labor_hours": 2500,
+    "machine_hours": 1200,
+    "material_units": 3500
+  },
+  "history": [
+    {"period": 1, "demand": {"t_shirt": 3200, "denim_jeans": 1500, "leather_bag": 400}},
+    {"period": 2, "demand": {"t_shirt": 3400, "denim_jeans": 1600, "leather_bag": 430}},
+    {"period": 3, "demand": {"t_shirt": 3600, "denim_jeans": 1700, "leather_bag": 460}},
+    {"period": 4, "demand": {"t_shirt": 3800, "denim_jeans": 1800, "leather_bag": 490}},
+    {"period": 5, "demand": {"t_shirt": 4000, "denim_jeans": 1900, "leather_bag": 520}}
+  ]
+}

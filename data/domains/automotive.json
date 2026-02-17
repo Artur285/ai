@@ -1,0 +1,53 @@
+{
+  "domain": "automotive",
+  "products": [
+    {
+      "name": "brake_disc",
+      "unit_price": 45,
+      "unit_cost": 18,
+      "max_production": 2000,
+      "labor_hours": 0.6,
+      "machine_hours": 1.2,
+      "material_units": 2.5
+    },
+    {
+      "name": "auto_bracket",
+      "unit_price": 32,
+      "unit_cost": 12,
+      "max_production": 3000,
+      "labor_hours": 0.4,
+      "machine_hours": 0.8,
+      "material_units": 1.5
+    },
+    {
+      "name": "rubber_seal",
+      "unit_price": 8,
+      "unit_cost": 2.5,
+      "max_production": 10000,
+      "labor_hours": 0.1,
+      "machine_hours": 0.15,
+      "material_units": 0.3
+    },
+    {
+      "name": "exhaust_pipe",
+      "unit_price": 75,
+      "unit_cost": 30,
+      "max_production": 1200,
+      "labor_hours": 1.0,
+      "machine_hours": 1.5,
+      "material_units": 3.0
+    }
+  ],
+  "resources": {
+    "labor_hours": 2000,
+    "machine_hours": 2500,
+    "material_units": 8000
+  },
+  "history": [
+    {"period": 1, "demand": {"brake_disc": 1200, "auto_bracket": 1800, "rubber_seal": 5000, "exhaust_pipe": 600}},
+    {"period": 2, "demand": {"brake_disc": 1250, "auto_bracket": 1900, "rubber_seal": 5200, "exhaust_pipe": 620}},
+    {"period": 3, "demand": {"brake_disc": 1300, "auto_bracket": 2000, "rubber_seal": 5500, "exhaust_pipe": 650}},
+    {"period": 4, "demand": {"brake_disc": 1350, "auto_bracket": 2100, "rubber_seal": 5700, "exhaust_pipe": 670}},
+    {"period": 5, "demand": {"brake_disc": 1400, "auto_bracket": 2200, "rubber_seal": 6000, "exhaust_pipe": 700}}
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "domain": "electronics",
+  "products": [
+    {
+      "name": "smartphone_case",
+      "unit_price": 25,
+      "unit_cost": 8,
+      "max_production": 2000,
+      "labor_hours": 0.3,
+      "machine_hours": 0.5,
+      "material_units": 0.8
+    },
+    {
+      "name": "circuit_board",
+      "unit_price": 85,
+      "unit_cost": 42,
+      "max_production": 800,
+      "labor_hours": 1.2,
+      "machine_hours": 2.0,
+      "material_units": 1.5
+    },
+    {
+      "name": "power_adapter",
+      "unit_price": 18,
+      "unit_cost": 7,
+      "max_production": 3000,
+      "labor_hours": 0.2,
+      "machine_hours": 0.3,
+      "material_units": 0.6
+    }
+  ],
+  "resources": {
+    "labor_hours": 800,
+    "machine_hours": 1200,
+    "material_units": 2000
+  },
+  "history": [
+    {"period": 1, "demand": {"smartphone_case": 1200, "circuit_board": 400, "power_adapter": 1800}},
+    {"period": 2, "demand": {"smartphone_case": 1350, "circuit_board": 420, "power_adapter": 1900}},
+    {"period": 3, "demand": {"smartphone_case": 1400, "circuit_board": 450, "power_adapter": 2050}},
+    {"period": 4, "demand": {"smartphone_case": 1500, "circuit_board": 480, "power_adapter": 2100}},
+    {"period": 5, "demand": {"smartphone_case": 1580, "circuit_board": 510, "power_adapter": 2250}}
+  ]
+}

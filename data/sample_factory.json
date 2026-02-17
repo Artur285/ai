@@ -1,0 +1,78 @@
+{
+  "products": [
+    {
+      "name": "widget",
+      "unit_price": 120,
+      "unit_cost": 70,
+      "max_production": 500,
+      "labor_hours": 2.0,
+      "machine_hours": 1.0,
+      "material_units": 3.0
+    },
+    {
+      "name": "gadget",
+      "unit_price": 95,
+      "unit_cost": 58,
+      "max_production": 450,
+      "labor_hours": 1.5,
+      "machine_hours": 1.2,
+      "material_units": 2.2
+    },
+    {
+      "name": "panel",
+      "unit_price": 160,
+      "unit_cost": 110,
+      "max_production": 260,
+      "labor_hours": 2.8,
+      "machine_hours": 1.7,
+      "material_units": 4.1
+    }
+  ],
+  "resources": {
+    "labor_hours": 1100,
+    "machine_hours": 700,
+    "material_units": 1500
+  },
+  "history": [
+    {
+      "period": 1,
+      "demand": {
+        "widget": 210,
+        "gadget": 180,
+        "panel": 95
+      }
+    },
+    {
+      "period": 2,
+      "demand": {
+        "widget": 225,
+        "gadget": 192,
+        "panel": 102
+      }
+    },
+    {
+      "period": 3,
+      "demand": {
+        "widget": 238,
+        "gadget": 208,
+        "panel": 109
+      }
+    },
+    {
+      "period": 4,
+      "demand": {
+        "widget": 255,
+        "gadget": 219,
+        "panel": 117
+      }
+    },
+    {
+      "period": 5,
+      "demand": {
+        "widget": 272,
+        "gadget": 230,
+        "panel": 124
+      }
+    }
+  ]
+}
